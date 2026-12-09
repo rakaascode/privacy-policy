@@ -18,8 +18,8 @@
         <h2 class="policy-title">Privacy Policy</h2>
         <p class="app-description">Local Wi-Fi Peer-to-Peer Messaging Application</p>
         <dl class="policy-meta">
-            <div><dt>Effective Date:</dt><dd><time datetime="2026-08-15">August 15, 2026</time></dd></div>
-            <div><dt>Version:</dt><dd>1.0</dd></div>
+            <div><dt>Effective Date:</dt><dd><time datetime="2026-12-09">December 9, 2026</time></dd></div>
+            <div><dt>Version:</dt><dd>1.1</dd></div>
         </dl>
     </header>
 
@@ -45,8 +45,8 @@
             <div class="summary-card-icon">
 
             </div>
-            <h3>No Tracking & No Ads</h3>
-            <p>We do not use advertising SDKs, analytics tracking, or third-party data brokers.</p>
+            <h3>Local Chats & Ad Transparency</h3>
+            <p>Your chats stay on your local network. If ads are enabled, Google AdMob may process limited device and advertising data to provide and measure ads.</p>
         </div>
     </div>
 
@@ -81,14 +81,14 @@
         <!-- Section 2 -->
         <section id="section-2">
             <h2><span class="section-number">2.</span> Data We Collect & How It Is Processed</h2>
-            <p>Because Wifora operates strictly on your local network, personal data collection by the developer is zero. However, to enable local discovery and chat features, the application processes the following information locally on your device:</p>
+            <p>Wifora is designed to keep profile information and chat content on your device and local Wi-Fi network. The app processes the following information locally to provide its peer-to-peer features:</p>
 
             <ul>
                 <li><strong>Profile Information (Display Name):</strong> When you set up your user profile, you choose a display name. This name is broadcast strictly across your current local Wi-Fi network using Network Service Discovery (NSD) so other local peers can identify you in chat.</li>
                 <li><strong>Local Messages & Chat Content:</strong> Messages sent in private or group ("Ruang Bersama") chats are transmitted directly between devices via standard UDP/TCP network sockets on the local network.</li>
                 <li><strong>Network Identifiers (SSID & Local IP):</strong> The application reads the connected Wi-Fi Network Name (SSID) and local IP address to identify local network boundaries and group devices on the same Wi-Fi.</li>
             </ul>
-            <p>None of the above information is transmitted outside your local Wi-Fi environment or sent to the developer.</p>
+            <p>The profile name and chat content described above are exchanged between nearby devices on the local network and are not sent to Wifora developer-operated servers. This statement does not apply to information that may be processed by third-party services, such as Google AdMob, when advertising is enabled.</p>
         </section>
 
         <!-- Section 3 -->
@@ -143,19 +143,27 @@
 
         <!-- Section 5 -->
         <section id="section-5">
-            <h2><span class="section-number">5.</span> Third-Party Services & Data Sharing</h2>
-            <p>Wifora values your privacy and independence. Therefore:</p>
-            <ul>
-                <li>We <strong>do not integration any third-party analytics</strong> SDKs (such as Google Analytics, Firebase Analytics, or Mixpanel).</li>
-                <li>We <strong>do not include advertising SDKs</strong> (such as Google AdMob).</li>
-                <li>We <strong>do not sell, rent, trade, or share</strong> any user data with third-party data brokers or marketing companies under any circumstances.</li>
-            </ul>
+            <h2><span class="section-number">5.</span> Third-Party Services, Advertising & Data Sharing</h2>
+            <p>Wifora may use <strong>Google AdMob</strong> to display advertisements. The local peer-to-peer chat feature is separate from the advertising service: chat messages and profile information are not intentionally sent to Google AdMob by Wifora.</p>
+
+            <h3>Google AdMob</h3>
+            <p>When advertising is enabled, Google and its advertising partners may process information such as device identifiers (including advertising IDs, where available), IP address, app and device information, approximate location inferred from IP address, ad interaction information, and diagnostic or fraud-prevention data. The exact information processed may depend on your device settings, the ad format, your location, and the advertising and consent configuration.</p>
+            <p>Google may use this information to deliver, personalize or limit advertisements, measure ad performance, prevent fraud, and provide or improve advertising services. Google processes information under its own privacy terms. For more information, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google's information about how AdMob uses data</a>.</p>
+
+            <h3>Consent and privacy choices</h3>
+            <p>Where required by applicable law or Google policy, Wifora uses Google's User Messaging Platform (UMP) SDK to present a privacy or consent message and collect or manage your choices. The message shown and the choices available may vary depending on your location and applicable requirements. You can use the choices presented in the message to manage consent, including choices about personalized advertising where available. If a privacy-options entry point is provided in the app, you can use it to review or change your choices.</p>
+            <p>Not every user will see the same consent message. Users in regions where a particular consent message is not required may not be shown that message. Other privacy requirements may still apply depending on the user's location.</p>
+
+            <h3>Other sharing</h3>
+            <p>We do not sell users' local chat messages or profile information. We do not knowingly provide this local chat content to advertising partners. Information handled by Google AdMob is subject to Google's terms and privacy practices, as described above.</p>
         </section>
 
         <!-- Section 6 -->
         <section id="section-6">
-            <h2><span class="section-number">6.</span> Children's Privacy (COPPA & GDPR Compliance)</h2>
-            <p>Wifora is designed for general audiences. Because our application does not collect, store, or transmit personal data to any external server, it is fully compliant with the Children's Online Privacy Protection Act (COPPA) and General Data Protection Regulation (GDPR). We do not knowingly collect personal information from children under the age of 13 (or 16 in certain jurisdictions).</p>
+            <h2><span class="section-number">6.</span> Children's Privacy & Regional Privacy Rights</h2>
+            <p>Wifora is intended for a general audience and is not specifically directed to children. We do not knowingly ask children to provide personal information to the developer. If you believe that a child has provided personal information to us, please contact us using the details in Section 9 so that we can review the request.</p>
+            <p>Where applicable, users may have privacy rights under laws such as the General Data Protection Regulation (GDPR), the UK data protection regime, or U.S. state privacy laws. Depending on the applicable law, these rights may include requesting access to, correction or deletion of personal information, objecting to or restricting certain processing, or withdrawing consent. To make a request, contact us using the details in Section 9.</p>
+            <p>Use of Google AdMob may involve processing by Google as an independent service provider or controller under its applicable terms. Wifora's use of a consent message does not by itself guarantee compliance with every privacy law. Our practices and in-app choices are intended to reflect the services and configurations actually used in the app.</p>
         </section>
 
         <!-- Section 7 -->
@@ -167,7 +175,7 @@
         <!-- Section 8 -->
         <section id="section-8">
             <h2><span class="section-number">8.</span> Changes to This Privacy Policy</h2>
-            <p>We may update our Privacy Policy from time to time to reflect changes in app functionality or legal requirements. Any updates will be published on this page with a revised "Effective Date". We encourage users to review this Privacy Policy periodically for any updates.</p>
+            <p>We may update this Privacy Policy from time to time to reflect changes in app functionality, third-party services, or legal requirements. Any updates will be published on this page with a revised "Effective Date". We encourage users to review this Privacy Policy periodically.</p>
         </section>
 
         <!-- Section 9 -->
